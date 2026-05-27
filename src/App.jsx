@@ -1388,7 +1388,9 @@ export default function App() {
 
             <form
               className="rv"
-              onSubmit={(e) => e.preventDefault()}
+              name="contact"
+              method="POST"
+              data-netlify="true"
               style={{
                 background: `${T.surface1}99`,
                 backdropFilter: "blur(12px)",
@@ -1399,6 +1401,7 @@ export default function App() {
                 gap: 24,
               }}
             >
+              <input type="hidden" name="form-name" value="contact" />
               {["Name", "Email"].map((field) => (
                 <div key={field}>
                   <label
@@ -1415,6 +1418,7 @@ export default function App() {
                   <input
                     type={field === "Email" ? "email" : "text"}
                     required
+                    name={field.toLowerCase()}
                     value={form[field.toLowerCase()]}
                     onChange={(e) =>
                       setForm((p) => ({
@@ -1458,6 +1462,7 @@ export default function App() {
                 <textarea
                   rows={5}
                   required
+                  name="message"
                   value={form.message}
                   onChange={(e) =>
                     setForm((p) => ({ ...p, message: e.target.value }))
