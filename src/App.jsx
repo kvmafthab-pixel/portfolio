@@ -714,28 +714,7 @@ export default function App() {
                   aspectRatio: "3/4",
                 }}
               >
-                {/* REPLACE: <img src="/portrait.jpg" alt="..." style={{width:'100%',height:'100%',objectFit:'cover'}} /> */}
-                <div
-                  style={{
-                    width: "100%",
-                    height: "100%",
-                    background: `linear-gradient(135deg, ${T.surface1}, ${T.surface2})`,
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                  }}
-                >
-                  <span
-                    style={{
-                      fontFamily: "'Syne', sans-serif",
-                      fontSize: 64,
-                      fontWeight: 800,
-                      color: `${T.copper}22`,
-                    }}
-                  >
-                    MA
-                  </span>
-                </div>
+                <img src="/afthab.jpg" alt="Muhammed Afthab — Custom Gaming PC Specialist in Dubai" style={{width:'100%',height:'100%',objectFit:'cover',filter:'grayscale(15%) contrast(1.1)',transition:'transform 0.7s'}} onMouseEnter={(e)=>e.currentTarget.style.transform='scale(1.02)'} onMouseLeave={(e)=>e.currentTarget.style.transform='scale(1)'} loading="lazy" />
                 <div
                   style={{
                     position: "absolute",
